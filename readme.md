@@ -9,4 +9,4 @@ source .venv/bin/activate
 `:` for commands, e.g. `:q` for quit, `wq` to save changes
 
 ## Todo
-Next chapter [Saving User Input: Testing the Database](https://www.obeythetestinggoat.com/book/chapter_05_post_and_database.html#_debugging_with_time_sleep)
+Next chapter [Improving Functional Tests: Ensuring Isolation and Removing Magic Sleeps](https://www.obeythetestinggoat.com/book/chapter_06_explicit_waits_1.html)
